@@ -1,0 +1,14 @@
+# auditlog
+
+> Tamper-evident audit logging for Rust: SHA-256 chain, immutable entries, and queryable audit trail. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [tamper-audit](https://docs.rs/tamper-audit): v0.2.3, Tamper-evident audit logging for Rust: SHA-256 chain, immutable entries, and queryable audit trail
+
+## Docs
+
+- [auditlog site](https://auditlog.wyattau.com/)
+- [Source](https://github.com/WyattAu/auditlog)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
