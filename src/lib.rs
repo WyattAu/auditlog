@@ -41,6 +41,7 @@ pub mod log;
 pub mod query;
 /// Storage backends.
 pub mod store;
+mod time_source;
 /// Chain verification.
 pub mod verify;
 

@@ -38,7 +38,7 @@ impl AuditEntry {
     ) -> Self {
         let entry = Self {
             id: Uuid::new_v4(),
-            timestamp: Utc::now(),
+            timestamp: crate::time_source::now(),
             actor: actor.into(),
             action: action.into(),
             resource: resource.into(),
@@ -67,7 +67,7 @@ impl AuditEntry {
     fn hash_data(&self) -> Vec<u8> {
         let mut data = Vec::new();
         data.extend_from_slice(self.id.as_bytes());
-        data.extend_from_slice(self.timestamp.to_rfc3339().as_bytes());
+        data.extend_from_slice(crate::time_source::rfc3339(self.timestamp).as_bytes());
         data.extend_from_slice(self.actor.as_bytes());
         data.extend_from_slice(self.action.as_bytes());
         data.extend_from_slice(self.resource.as_bytes());
