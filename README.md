@@ -13,10 +13,10 @@ Tamper-evident audit logging for Rust; SHA-256 chain, immutable entries, and que
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.2.3</td><td></td></tr>
-<tr><td>downloads</td><td>3,182</td><td></td></tr>
+<tr><td>downloads</td><td>3,183</td><td></td></tr>
 <tr><td>crate_count</td><td>1</td><td></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>52.0 %</td><td></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>25</td><td></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>51.9 %</td><td></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>27</td><td></td></tr>
 <tr><td>security.advisories.open</td><td>11</td><td></td></tr>
 </table>
 </td>
