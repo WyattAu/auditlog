@@ -13,11 +13,50 @@ Tamper-evident audit logging for Rust; SHA-256 chain, immutable entries, and que
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
 <tr><td>cargo.version.published</td><td>0.2.3</td><td></td></tr>
-<tr><td>downloads</td><td>3,183</td><td></td></tr>
-<tr><td>crate_count</td><td>1</td><td></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>51.9 %</td><td></td></tr>
-<tr><td>ci.runs_completed.30d</td><td>27</td><td></td></tr>
-<tr><td>security.advisories.open</td><td>11</td><td></td></tr>
+<tr><td>downloads</td><td>3,183</td><td><sub>↑</sub></td></tr>
+<tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>51.7 %</td><td><sub>↓</sub></td></tr>
+<tr><td>ci.runs_completed.30d</td><td>29</td><td><sub>↑</sub></td></tr>
+<tr><td>security.advisories.open</td><td>11</td><td><sub>=</sub></td></tr>
+<tr><td>bench.audit-chain-verify-large.p50</td><td>3.023703411764706</td><td></td></tr>
+<tr><td>bench.audit-chain-verify-large.p95</td><td>3.4442958823529413</td><td></td></tr>
+<tr><td>bench.audit-chain-verify-large.p99</td><td>3.4599747647058825</td><td></td></tr>
+<tr><td>bench.audit-chain-verify-medium.p50</td><td>0.28913994623655914</td><td></td></tr>
+<tr><td>bench.audit-chain-verify-medium.p95</td><td>0.29488645</td><td></td></tr>
+<tr><td>bench.audit-chain-verify-medium.p99</td><td>0.29615332653061227</td><td></td></tr>
+<tr><td>bench.audit-chain-verify-small.p50</td><td>0.03209811884550085</td><td></td></tr>
+<tr><td>bench.audit-chain-verify-small.p95</td><td>0.03264200474383302</td><td></td></tr>
+<tr><td>bench.audit-chain-verify-small.p99</td><td>0.03285170023603461</td><td></td></tr>
+<tr><td>bench.audit-entry-compute-hash.p50</td><td>0.00286680462962963</td><td></td></tr>
+<tr><td>bench.audit-entry-compute-hash.p95</td><td>0.002920658563899868</td><td></td></tr>
+<tr><td>bench.audit-entry-compute-hash.p99</td><td>0.002964637855072464</td><td></td></tr>
+<tr><td>bench.audit-entry-creation.p50</td><td>0.0034937194192552574</td><td></td></tr>
+<tr><td>bench.audit-entry-creation.p95</td><td>0.003585147247119078</td><td></td></tr>
+<tr><td>bench.audit-entry-creation.p99</td><td>0.003638120892018779</td><td></td></tr>
+<tr><td>bench.audit-entry-verify-hash.p50</td><td>0.00281711773037827</td><td></td></tr>
+<tr><td>bench.audit-entry-verify-hash.p95</td><td>0.0028679779036827197</td><td></td></tr>
+<tr><td>bench.audit-entry-verify-hash.p99</td><td>0.0029079631728045324</td><td></td></tr>
+<tr><td>bench.audit-log-append.p50</td><td>0.006751991889063318</td><td></td></tr>
+<tr><td>bench.audit-log-append.p95</td><td>0.006979209677419355</td><td></td></tr>
+<tr><td>bench.audit-log-append.p99</td><td>0.007411166357452072</td><td></td></tr>
+<tr><td>bench.audit-log-append-chained.p50</td><td>0.01032174854840621</td><td></td></tr>
+<tr><td>bench.audit-log-append-chained.p95</td><td>0.010683449337260675</td><td></td></tr>
+<tr><td>bench.audit-log-append-chained.p99</td><td>0.010737848674521351</td><td></td></tr>
+<tr><td>bench.audit-log-new.p50</td><td>0.00312363636936256</td><td></td></tr>
+<tr><td>bench.audit-log-new.p95</td><td>0.0031789268077601408</td><td></td></tr>
+<tr><td>bench.audit-log-new.p99</td><td>0.003245002914951989</td><td></td></tr>
+<tr><td>bench.audit-query-by-action.p50</td><td>0.008418915254237288</td><td></td></tr>
+<tr><td>bench.audit-query-by-action.p95</td><td>0.008606658260159281</td><td></td></tr>
+<tr><td>bench.audit-query-by-action.p99</td><td>0.008801623708143861</td><td></td></tr>
+<tr><td>bench.audit-query-by-actor.p50</td><td>0.01377971604063312</td><td></td></tr>
+<tr><td>bench.audit-query-by-actor.p95</td><td>0.013974375952790757</td><td></td></tr>
+<tr><td>bench.audit-query-by-actor.p99</td><td>0.014039046089118375</td><td></td></tr>
+<tr><td>bench.audit-query-by-resource.p50</td><td>0.0025661614532100467</td><td></td></tr>
+<tr><td>bench.audit-query-by-resource.p95</td><td>0.0026338084683148622</td><td></td></tr>
+<tr><td>bench.audit-query-by-resource.p99</td><td>0.002703820971867008</td><td></td></tr>
+<tr><td>bench.audit-structured-query.p50</td><td>0.02555848564102564</td><td></td></tr>
+<tr><td>bench.audit-structured-query.p95</td><td>0.026112707692307693</td><td></td></tr>
+<tr><td>bench.audit-structured-query.p99</td><td>0.02642701282051282</td><td></td></tr>
 </table>
 </td>
 <td valign="top">
@@ -37,6 +76,26 @@ Tamper-evident audit logging for Rust; SHA-256 chain, immutable entries, and que
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
 | auditlog | 0.1.0 | 29 | 1 | 5 | n/a | 9 | false | false |
+</details>
+
+<details>
+<summary><b>Benchmarks</b> (p50 / p95 / p99, ms per iter)</summary>
+
+| Bench | p50 | p95 | p99 | p99.9 | mean | samples |
+|---|---|---|---|---|---|---|
+| audit-chain-verify-large | 3.023703 | 3.444296 | 3.459975 | 3.472538 | 3.060317 | 100 |
+| audit-chain-verify-medium | 0.289140 | 0.294886 | 0.296153 | 0.297015 | 0.289937 | 100 |
+| audit-chain-verify-small | 0.032098 | 0.032642 | 0.032852 | 0.033153 | 0.032141 | 100 |
+| audit-entry-compute-hash | 0.002867 | 0.002921 | 0.002965 | 0.002970 | 0.002872 | 100 |
+| audit-entry-creation | 0.003494 | 0.003585 | 0.003638 | 0.003639 | 0.003510 | 100 |
+| audit-entry-verify-hash | 0.002817 | 0.002868 | 0.002908 | 0.003025 | 0.002822 | 100 |
+| audit-log-append | 0.006752 | 0.006979 | 0.007411 | 0.007447 | 0.006784 | 100 |
+| audit-log-append-chained | 0.010322 | 0.010683 | 0.010738 | 0.010897 | 0.010335 | 100 |
+| audit-log-new | 0.003124 | 0.003179 | 0.003245 | 0.003248 | 0.003128 | 100 |
+| audit-query-by-action | 0.008419 | 0.008607 | 0.008802 | 0.008816 | 0.008452 | 100 |
+| audit-query-by-actor | 0.013780 | 0.013974 | 0.014039 | 0.014053 | 0.013103 | 100 |
+| audit-query-by-resource | 0.002566 | 0.002634 | 0.002704 | 0.002796 | 0.002566 | 100 |
+| audit-structured-query | 0.025558 | 0.026113 | 0.026427 | 0.026716 | 0.025559 | 100 |
 </details>
 
 <details>

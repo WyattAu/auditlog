@@ -1,8 +1,150 @@
 {
   "data": {
-    "collected_at": "2026-12-26T20:11:46Z",
-    "commit": "b49319b",
+    "collected_at": "2026-12-26T21:24:58Z",
+    "commit": "70e67fc",
     "families": {
+      "bench": {
+        "data": {
+          "benches": [
+            {
+              "mean_ms": 3.0603172182352942,
+              "name": "audit-chain-verify-large",
+              "p50_ms": 3.023703411764706,
+              "p90_ms": 3.3685662352941175,
+              "p95_ms": 3.4442958823529413,
+              "p999_ms": 3.4725375294117646,
+              "p99_ms": 3.4599747647058825,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.2899367197395741,
+              "name": "audit-chain-verify-medium",
+              "p50_ms": 0.28913994623655914,
+              "p90_ms": 0.2938990515873016,
+              "p95_ms": 0.29488645,
+              "p999_ms": 0.29701457000000003,
+              "p99_ms": 0.29615332653061227,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.032140949485248656,
+              "name": "audit-chain-verify-small",
+              "p50_ms": 0.03209811884550085,
+              "p90_ms": 0.03233390591397849,
+              "p95_ms": 0.03264200474383302,
+              "p999_ms": 0.03315308602150538,
+              "p99_ms": 0.03285170023603461,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.002872352430567682,
+              "name": "audit-entry-compute-hash",
+              "p50_ms": 0.00286680462962963,
+              "p90_ms": 0.0028950591304347825,
+              "p95_ms": 0.0029206585638998682,
+              "p999_ms": 0.0029698134661835748,
+              "p99_ms": 0.002964637855072464,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.0035095361700951816,
+              "name": "audit-entry-creation",
+              "p50_ms": 0.0034937194192552574,
+              "p90_ms": 0.003576394366197183,
+              "p95_ms": 0.003585147247119078,
+              "p999_ms": 0.003638530809859155,
+              "p99_ms": 0.003638120892018779,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.002821920127358516,
+              "name": "audit-entry-verify-hash",
+              "p50_ms": 0.00281711773037827,
+              "p90_ms": 0.0028609371843823133,
+              "p95_ms": 0.0028679779036827197,
+              "p999_ms": 0.003024660056657224,
+              "p99_ms": 0.0029079631728045324,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.006783954194889286,
+              "name": "audit-log-append",
+              "p50_ms": 0.006751991889063318,
+              "p90_ms": 0.00693715619047619,
+              "p95_ms": 0.006979209677419355,
+              "p999_ms": 0.007446577664399093,
+              "p99_ms": 0.007411166357452072,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.010335020450074277,
+              "name": "audit-log-append-chained",
+              "p50_ms": 0.01032174854840621,
+              "p90_ms": 0.010620920402781108,
+              "p95_ms": 0.010683449337260677,
+              "p999_ms": 0.010896762199312715,
+              "p99_ms": 0.010737848674521353,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.0031281344774785856,
+              "name": "audit-log-new",
+              "p50_ms": 0.00312363636936256,
+              "p90_ms": 0.0031583539094650207,
+              "p95_ms": 0.0031789268077601408,
+              "p999_ms": 0.0032482366255144036,
+              "p99_ms": 0.003245002914951989,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.008452329662743611,
+              "name": "audit-query-by-action",
+              "p50_ms": 0.008418915254237288,
+              "p90_ms": 0.008579975573280158,
+              "p95_ms": 0.008606658260159281,
+              "p999_ms": 0.008815868644067798,
+              "p99_ms": 0.008801623708143861,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.013103460318860833,
+              "name": "audit-query-by-actor",
+              "p50_ms": 0.013779716040633121,
+              "p90_ms": 0.013922036692223439,
+              "p95_ms": 0.013974375952790755,
+              "p999_ms": 0.014052846987951806,
+              "p99_ms": 0.014039046089118377,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.0025664606202263286,
+              "name": "audit-query-by-resource",
+              "p50_ms": 0.0025661614532100467,
+              "p90_ms": 0.002618089620630861,
+              "p95_ms": 0.0026338084683148622,
+              "p999_ms": 0.0027957747035573127,
+              "p99_ms": 0.002703820971867008,
+              "samples": 100
+            },
+            {
+              "mean_ms": 0.02555901482802768,
+              "name": "audit-structured-query",
+              "p50_ms": 0.02555848564102564,
+              "p90_ms": 0.02605841717948718,
+              "p95_ms": 0.026112707692307693,
+              "p999_ms": 0.02671574358974359,
+              "p99_ms": 0.02642701282051282,
+              "samples": 100
+            }
+          ],
+          "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.bench",
+        "updated_at": "2026-12-26T21:24:54Z",
+        "ver": 1
+      },
       "cargo": {
         "data": {
           "crate": "tamper-audit",
@@ -16,26 +158,26 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-26T20:11:41Z",
+        "updated_at": "2026-12-26T21:24:50Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-26T13:04:49Z",
+            "at": "2026-12-26T20:14:29Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.519,
+          "pass_rate": 0.517,
           "repo": "WyattAu/auditlog",
-          "runs_completed": 27,
-          "runs_success": 14,
+          "runs_completed": 29,
+          "runs_success": 15,
           "source": "https://github.com/WyattAu/auditlog/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-26T20:11:43Z",
+        "updated_at": "2026-12-26T21:24:52Z",
         "ver": 1
       },
       "code": {
@@ -52,7 +194,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-26T20:11:45Z",
+        "updated_at": "2026-12-26T21:24:53Z",
         "ver": 1
       },
       "competitors": {
@@ -78,7 +220,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-26T20:11:46Z",
+        "updated_at": "2026-12-26T21:24:54Z",
         "ver": 1
       },
       "docs": {
@@ -92,12 +234,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-26T20:11:46Z",
+        "updated_at": "2026-12-26T21:24:54Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 20,
+          "commits_90d": 21,
           "contributors": 2,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -106,7 +248,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-26T20:11:46Z",
+        "updated_at": "2026-12-26T21:24:54Z",
         "ver": 1
       },
       "graph": {
@@ -193,7 +335,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-26T20:11:46Z",
+        "updated_at": "2026-12-26T21:24:54Z",
         "ver": 1
       },
       "platform": {
@@ -212,7 +354,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-26T20:11:45Z",
+        "updated_at": "2026-12-26T21:24:53Z",
         "ver": 1
       },
       "security": {
@@ -280,21 +422,77 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-26T20:11:45Z",
+        "updated_at": "2026-12-26T21:24:53Z",
         "ver": 1
       },
       "size": {
         "data": {
+          "artifacts": 3,
           "dir": "/home/wyatt/dev/src/github.com/WyattAu/auditlog/target/release",
-          "status": "not-built"
+          "largest_bytes": 0,
+          "largest_name": "",
+          "source": "artifact stat (existing build output)",
+          "status": "ok",
+          "total_bytes": 0
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-26T20:11:46Z",
+        "updated_at": "2026-12-26T21:24:54Z",
         "ver": 1
       }
     },
-    "history": {},
+    "history": {
+      "cargo.downloads": [
+        {
+          "ts": "2026-12-26T13:03:37Z",
+          "value": 3182.0
+        },
+        {
+          "ts": "2026-12-26T20:11:46Z",
+          "value": 3183.0
+        }
+      ],
+      "ci.pass_rate.30d": [
+        {
+          "ts": "2026-12-26T13:03:37Z",
+          "value": 0.52
+        },
+        {
+          "ts": "2026-12-26T20:11:46Z",
+          "value": 0.519
+        }
+      ],
+      "ci.runs_completed.30d": [
+        {
+          "ts": "2026-12-26T13:03:37Z",
+          "value": 25.0
+        },
+        {
+          "ts": "2026-12-26T20:11:46Z",
+          "value": 27.0
+        }
+      ],
+      "security.advisories.open": [
+        {
+          "ts": "2026-12-26T13:03:37Z",
+          "value": 11.0
+        },
+        {
+          "ts": "2026-12-26T20:11:46Z",
+          "value": 11.0
+        }
+      ],
+      "workspace.crate_count": [
+        {
+          "ts": "2026-12-26T13:03:37Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-26T20:11:46Z",
+          "value": 1.0
+        }
+      ]
+    },
     "metrics": [
       {
         "label": "measured",
@@ -322,14 +520,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/auditlog/actions",
         "unit": "ratio",
-        "value": 0.519
+        "value": 0.517
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/auditlog/actions",
         "unit": "count",
-        "value": 27
+        "value": 29
       },
       {
         "label": "measured",
@@ -337,6 +535,279 @@
         "source": "cargo audit",
         "unit": "count",
         "value": 11
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-chain-verify-large.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 3.023703411764706
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-chain-verify-large.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 3.4442958823529413
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-chain-verify-large.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 3.4599747647058825
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-chain-verify-medium.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.28913994623655914
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-chain-verify-medium.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.29488645
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-chain-verify-medium.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.29615332653061227
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-chain-verify-small.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.03209811884550085
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-chain-verify-small.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.03264200474383302
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-chain-verify-small.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.03285170023603461
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-entry-compute-hash.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.00286680462962963
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-entry-compute-hash.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0029206585638998682
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-entry-compute-hash.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.002964637855072464
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-entry-creation.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0034937194192552574
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-entry-creation.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.003585147247119078
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-entry-creation.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.003638120892018779
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-entry-verify-hash.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.00281711773037827
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-entry-verify-hash.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0028679779036827197
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-entry-verify-hash.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0029079631728045324
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-log-append.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.006751991889063318
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-log-append.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.006979209677419355
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-log-append.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.007411166357452072
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-log-append-chained.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.01032174854840621
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-log-append-chained.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.010683449337260677
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-log-append-chained.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.010737848674521353
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-log-new.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.00312363636936256
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-log-new.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0031789268077601408
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-log-new.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.003245002914951989
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-query-by-action.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.008418915254237288
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-query-by-action.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.008606658260159281
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-query-by-action.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.008801623708143861
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-query-by-actor.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.013779716040633121
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-query-by-actor.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.013974375952790755
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-query-by-actor.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.014039046089118377
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-query-by-resource.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0025661614532100467
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-query-by-resource.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.0026338084683148622
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-query-by-resource.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.002703820971867008
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-structured-query.p50",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.02555848564102564
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-structured-query.p95",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.026112707692307693
+      },
+      {
+        "label": "measured",
+        "name": "bench.audit-structured-query.p99",
+        "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
+        "unit": "millis",
+        "value": 0.02642701282051282
       }
     ],
     "repo": "auditlog",
@@ -344,6 +815,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-26T20:11:46Z",
+  "updated_at": "2026-12-26T21:24:58Z",
   "ver": 1
 }
