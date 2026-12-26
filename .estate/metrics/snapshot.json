@@ -1,0 +1,349 @@
+{
+  "data": {
+    "collected_at": "2026-12-26T13:03:37Z",
+    "commit": "bf68a4a",
+    "families": {
+      "cargo": {
+        "data": {
+          "crate": "tamper-audit",
+          "downloads": 3182,
+          "downloads_recent": 3158,
+          "source": "https://crates.io/crates/tamper-audit",
+          "status": "ok",
+          "version_local": "0.2.3",
+          "version_published": "0.2.3",
+          "workspace_crates": 1
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.cargo",
+        "updated_at": "2026-12-26T13:03:32Z",
+        "ver": 1
+      },
+      "ci": {
+        "data": {
+          "last_failure": {
+            "at": "2026-12-25T07:37:06Z",
+            "workflow": "CI"
+          },
+          "pass_rate": 0.52,
+          "repo": "WyattAu/auditlog",
+          "runs_completed": 25,
+          "runs_success": 13,
+          "source": "https://github.com/WyattAu/auditlog/actions",
+          "status": "ok",
+          "window_days": 30
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.ci",
+        "updated_at": "2026-12-26T13:03:34Z",
+        "ver": 1
+      },
+      "code": {
+        "data": {
+          "edition": "2024",
+          "features": 4,
+          "files": 13,
+          "lines": 1781,
+          "msrv": "1.85",
+          "source": "source scan + Cargo.toml",
+          "status": "ok",
+          "unsafe_blocks": 1,
+          "unwrap_expect": 72
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.code",
+        "updated_at": "2026-12-26T13:03:36Z",
+        "ver": 1
+      },
+      "competitors": {
+        "data": {
+          "rows": [
+            {
+              "crate": "auditlog",
+              "direct_deps": 9,
+              "downloads": 29,
+              "github": "WyattAu/auditlog",
+              "license": "MIT",
+              "msrv": "n/a",
+              "no_std_support": false,
+              "open_issues": 5,
+              "stars": 1,
+              "version": "0.1.0",
+              "wasm_support": false
+            }
+          ],
+          "set": [],
+          "source": "crates.io API + GitHub API + raw manifests",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.competitors",
+        "updated_at": "2026-12-26T13:03:37Z",
+        "ver": 1
+      },
+      "docs": {
+        "data": {
+          "by_kind": {},
+          "by_status": {},
+          "registered": 0,
+          "source": "front matter scan (doc-format v1)",
+          "status": "ok",
+          "unregistered": 8
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.docs",
+        "updated_at": "2026-12-26T13:03:37Z",
+        "ver": 1
+      },
+      "git": {
+        "data": {
+          "commits_90d": 19,
+          "contributors": 2,
+          "last_commit_age_days": 1,
+          "source": "git log/shortlog/tag",
+          "status": "ok",
+          "tags": 3
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.git",
+        "updated_at": "2026-12-26T13:03:37Z",
+        "ver": 1
+      },
+      "graph": {
+        "data": {
+          "deps_direct": 12,
+          "duplicate_crates": 18,
+          "duplicates": [
+            {
+              "crate": "getrandom",
+              "versions": 3
+            },
+            {
+              "crate": "hashbrown",
+              "versions": 2
+            },
+            {
+              "crate": "r-efi",
+              "versions": 2
+            },
+            {
+              "crate": "rand",
+              "versions": 2
+            },
+            {
+              "crate": "rand_chacha",
+              "versions": 2
+            },
+            {
+              "crate": "rand_core",
+              "versions": 2
+            },
+            {
+              "crate": "redox_syscall",
+              "versions": 2
+            },
+            {
+              "crate": "syn",
+              "versions": 2
+            },
+            {
+              "crate": "webpki-roots",
+              "versions": 2
+            },
+            {
+              "crate": "windows-sys",
+              "versions": 4
+            },
+            {
+              "crate": "windows-targets",
+              "versions": 2
+            },
+            {
+              "crate": "windows_aarch64_gnullvm",
+              "versions": 2
+            },
+            {
+              "crate": "windows_aarch64_msvc",
+              "versions": 2
+            },
+            {
+              "crate": "windows_i686_gnu",
+              "versions": 2
+            },
+            {
+              "crate": "windows_i686_msvc",
+              "versions": 2
+            },
+            {
+              "crate": "windows_x86_64_gnu",
+              "versions": 2
+            },
+            {
+              "crate": "windows_x86_64_gnullvm",
+              "versions": 2
+            },
+            {
+              "crate": "windows_x86_64_msvc",
+              "versions": 2
+            }
+          ],
+          "lock_packages": 272,
+          "source": "Cargo.lock",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.graph",
+        "updated_at": "2026-12-26T13:03:37Z",
+        "ver": 1
+      },
+      "platform": {
+        "data": {
+          "async_runtime": "tokio/async",
+          "ci_os_runners": 0,
+          "crate_type": [
+            "lib"
+          ],
+          "edition": "2024",
+          "msrv": "1.85",
+          "no_std": false,
+          "source": "Cargo.toml + source scan + CI config",
+          "status": "ok",
+          "wasm_ci_tested": false
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.platform",
+        "updated_at": "2026-12-26T13:03:36Z",
+        "ver": 1
+      },
+      "security": {
+        "data": {
+          "advisories": [
+            {
+              "id": "RUSTSEC-2026-0459",
+              "package": "libsqlite3-sys",
+              "title": "`libsqlite3-sys` via C SQLite CVE-2026-119375"
+            },
+            {
+              "id": "RUSTSEC-2026-0346",
+              "package": "rustls",
+              "title": "`Debug` impls for client session values expose TLS secrets"
+            },
+            {
+              "id": "RUSTSEC-2026-0347",
+              "package": "rustls",
+              "title": "Buffered application data sent to outer server after ECH rejection"
+            },
+            {
+              "id": "RUSTSEC-2026-0348",
+              "package": "rustls",
+              "title": "Brotli certificate decompression can allocate up to 1 GiB before authentication"
+            },
+            {
+              "id": "RUSTSEC-2026-0349",
+              "package": "rustls",
+              "title": "Unauthenticated ServerHello can downgrade later connections to classical key exchange"
+            },
+            {
+              "id": "RUSTSEC-2026-0382",
+              "package": "rustls-webpki",
+              "title": "Certificate verification may accept distrusted intermediates"
+            },
+            {
+              "id": "RUSTSEC-2026-0649",
+              "package": "serde_json",
+              "title": "Deserializing RawValue from Map skips JSON validation"
+            },
+            {
+              "id": "RUSTSEC-2026-0650",
+              "package": "serde_json",
+              "title": "Parsing Value from untrusted input can overflow stack"
+            },
+            {
+              "id": "RUSTSEC-2026-0659",
+              "package": "serde_json",
+              "title": "Deserialization of `bool` in a map key can produce non-UTF-8 error message"
+            },
+            {
+              "id": "RUSTSEC-2026-0592",
+              "package": "url",
+              "title": "Stack overflow in `Url::origin()` on nested `blob:` URLs"
+            },
+            {
+              "id": "RUSTSEC-2026-0381",
+              "package": "webpki-roots",
+              "title": "Bundled root certificates allow trust in distrusted emSign intermediates"
+            }
+          ],
+          "advisories_open": 11,
+          "source": "cargo audit (auditlog)",
+          "status": "ok"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.security",
+        "updated_at": "2026-12-26T13:03:36Z",
+        "ver": 1
+      },
+      "size": {
+        "data": {
+          "dir": "/home/wyatt/dev/src/github.com/WyattAu/auditlog/target/release",
+          "status": "not-built"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.size",
+        "updated_at": "2026-12-26T13:03:37Z",
+        "ver": 1
+      }
+    },
+    "history": {},
+    "metrics": [
+      {
+        "label": "measured",
+        "name": "cargo.version.published",
+        "source": "https://crates.io/crates/tamper-audit",
+        "unit": "text",
+        "value": "0.2.3"
+      },
+      {
+        "label": "measured",
+        "name": "cargo.downloads",
+        "source": "https://crates.io/crates/tamper-audit",
+        "unit": "count",
+        "value": 3182
+      },
+      {
+        "label": "measured",
+        "name": "workspace.crate_count",
+        "source": "cargo metadata",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "ci.pass_rate.30d",
+        "source": "https://github.com/WyattAu/auditlog/actions",
+        "unit": "ratio",
+        "value": 0.52
+      },
+      {
+        "label": "measured",
+        "name": "ci.runs_completed.30d",
+        "source": "https://github.com/WyattAu/auditlog/actions",
+        "unit": "count",
+        "value": 25
+      },
+      {
+        "label": "measured",
+        "name": "security.advisories.open",
+        "source": "cargo audit",
+        "unit": "count",
+        "value": 11
+      }
+    ],
+    "repo": "auditlog",
+    "repo_slug": "WyattAu/auditlog"
+  },
+  "fmt": "estate.data",
+  "kind": "estate.metrics.snapshot",
+  "updated_at": "2026-12-26T13:03:37Z",
+  "ver": 1
+}
