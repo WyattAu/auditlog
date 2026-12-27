@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-26T21:24:58Z",
-    "commit": "70e67fc",
+    "collected_at": "2026-12-27T05:12:41Z",
+    "commit": "1abed0c",
     "families": {
       "bench": {
         "data": {
@@ -142,14 +142,14 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-26T21:24:54Z",
+        "updated_at": "2026-12-27T05:12:35Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "tamper-audit",
-          "downloads": 3183,
-          "downloads_recent": 3159,
+          "downloads": 3186,
+          "downloads_recent": 3162,
           "source": "https://crates.io/crates/tamper-audit",
           "status": "ok",
           "version_local": "0.2.3",
@@ -158,26 +158,26 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-26T21:24:50Z",
+        "updated_at": "2026-12-27T05:12:28Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-26T20:14:29Z",
+            "at": "2026-12-27T05:07:11Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.517,
+          "pass_rate": 0.515,
           "repo": "WyattAu/auditlog",
-          "runs_completed": 29,
-          "runs_success": 15,
+          "runs_completed": 33,
+          "runs_success": 17,
           "source": "https://github.com/WyattAu/auditlog/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-26T21:24:52Z",
+        "updated_at": "2026-12-27T05:12:29Z",
         "ver": 1
       },
       "code": {
@@ -194,7 +194,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-26T21:24:53Z",
+        "updated_at": "2026-12-27T05:12:34Z",
         "ver": 1
       },
       "competitors": {
@@ -204,12 +204,10 @@
               "crate": "auditlog",
               "direct_deps": 9,
               "downloads": 29,
+              "gh_error": "gh: https://api.github.com/repos/WyattAu/auditlog: status code 403",
               "github": "WyattAu/auditlog",
-              "license": "MIT",
               "msrv": "n/a",
               "no_std_support": false,
-              "open_issues": 5,
-              "stars": 1,
               "version": "0.1.0",
               "wasm_support": false
             }
@@ -220,7 +218,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-26T21:24:54Z",
+        "updated_at": "2026-12-27T05:12:35Z",
         "ver": 1
       },
       "docs": {
@@ -234,12 +232,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-26T21:24:54Z",
+        "updated_at": "2026-12-27T05:12:35Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 21,
+          "commits_90d": 23,
           "contributors": 2,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -248,7 +246,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-26T21:24:54Z",
+        "updated_at": "2026-12-27T05:12:35Z",
         "ver": 1
       },
       "graph": {
@@ -335,7 +333,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-26T21:24:54Z",
+        "updated_at": "2026-12-27T05:12:35Z",
         "ver": 1
       },
       "platform": {
@@ -354,7 +352,35 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-26T21:24:53Z",
+        "updated_at": "2026-12-27T05:12:34Z",
+        "ver": 1
+      },
+      "progress": {
+        "data": {
+          "files": 13,
+          "fixme": 0,
+          "hack": 0,
+          "lines": 1781,
+          "open_issues": 5,
+          "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+          "status": "ok",
+          "todo": 0
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.progress",
+        "updated_at": "2026-12-27T05:12:35Z",
+        "ver": 1
+      },
+      "secrets": {
+        "data": {
+          "findings": 0,
+          "source": "gitleaks detect over working tree",
+          "status": "ok",
+          "tool": "gitleaks"
+        },
+        "fmt": "estate.data",
+        "kind": "estate.metrics.secrets",
+        "updated_at": "2026-12-27T05:12:37Z",
         "ver": 1
       },
       "security": {
@@ -422,7 +448,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-26T21:24:53Z",
+        "updated_at": "2026-12-27T05:12:34Z",
         "ver": 1
       },
       "size": {
@@ -437,11 +463,401 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-26T21:24:54Z",
+        "updated_at": "2026-12-27T05:12:35Z",
         "ver": 1
       }
     },
     "history": {
+      "bench.audit-chain-verify-large.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 3.023703411764706
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 3.023703411764706
+        }
+      ],
+      "bench.audit-chain-verify-large.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 3.4442958823529413
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 3.4442958823529413
+        }
+      ],
+      "bench.audit-chain-verify-large.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 3.4599747647058825
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 3.4599747647058825
+        }
+      ],
+      "bench.audit-chain-verify-medium.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.28913994623655914
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.28913994623655914
+        }
+      ],
+      "bench.audit-chain-verify-medium.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.29488645
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.29488645
+        }
+      ],
+      "bench.audit-chain-verify-medium.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.29615332653061227
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.29615332653061227
+        }
+      ],
+      "bench.audit-chain-verify-small.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.03209811884550085
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.03209811884550085
+        }
+      ],
+      "bench.audit-chain-verify-small.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.03264200474383302
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.03264200474383302
+        }
+      ],
+      "bench.audit-chain-verify-small.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.03285170023603461
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.03285170023603461
+        }
+      ],
+      "bench.audit-entry-compute-hash.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.00286680462962963
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.00286680462962963
+        }
+      ],
+      "bench.audit-entry-compute-hash.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.002920658563899868
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.002920658563899868
+        }
+      ],
+      "bench.audit-entry-compute-hash.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.002964637855072464
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.002964637855072464
+        }
+      ],
+      "bench.audit-entry-creation.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.0034937194192552574
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.0034937194192552574
+        }
+      ],
+      "bench.audit-entry-creation.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.003585147247119078
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.003585147247119078
+        }
+      ],
+      "bench.audit-entry-creation.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.003638120892018779
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.003638120892018779
+        }
+      ],
+      "bench.audit-entry-verify-hash.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.00281711773037827
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.00281711773037827
+        }
+      ],
+      "bench.audit-entry-verify-hash.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.0028679779036827197
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.0028679779036827197
+        }
+      ],
+      "bench.audit-entry-verify-hash.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.0029079631728045324
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.0029079631728045324
+        }
+      ],
+      "bench.audit-log-append-chained.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.01032174854840621
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.01032174854840621
+        }
+      ],
+      "bench.audit-log-append-chained.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.010683449337260675
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.010683449337260675
+        }
+      ],
+      "bench.audit-log-append-chained.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.010737848674521351
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.010737848674521351
+        }
+      ],
+      "bench.audit-log-append.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.006751991889063318
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.006751991889063318
+        }
+      ],
+      "bench.audit-log-append.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.006979209677419355
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.006979209677419355
+        }
+      ],
+      "bench.audit-log-append.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.007411166357452072
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.007411166357452072
+        }
+      ],
+      "bench.audit-log-new.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.00312363636936256
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.00312363636936256
+        }
+      ],
+      "bench.audit-log-new.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.0031789268077601408
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.0031789268077601408
+        }
+      ],
+      "bench.audit-log-new.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.003245002914951989
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.003245002914951989
+        }
+      ],
+      "bench.audit-query-by-action.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.008418915254237288
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.008418915254237288
+        }
+      ],
+      "bench.audit-query-by-action.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.008606658260159281
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.008606658260159281
+        }
+      ],
+      "bench.audit-query-by-action.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.008801623708143861
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.008801623708143861
+        }
+      ],
+      "bench.audit-query-by-actor.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.01377971604063312
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.01377971604063312
+        }
+      ],
+      "bench.audit-query-by-actor.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.013974375952790757
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.013974375952790757
+        }
+      ],
+      "bench.audit-query-by-actor.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.014039046089118375
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.014039046089118375
+        }
+      ],
+      "bench.audit-query-by-resource.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.0025661614532100467
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.0025661614532100467
+        }
+      ],
+      "bench.audit-query-by-resource.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.0026338084683148622
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.0026338084683148622
+        }
+      ],
+      "bench.audit-query-by-resource.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.002703820971867008
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.002703820971867008
+        }
+      ],
+      "bench.audit-structured-query.p50": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.02555848564102564
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.02555848564102564
+        }
+      ],
+      "bench.audit-structured-query.p95": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.026112707692307693
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.026112707692307693
+        }
+      ],
+      "bench.audit-structured-query.p99": [
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.02642701282051282
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.02642701282051282
+        }
+      ],
       "cargo.downloads": [
         {
           "ts": "2026-12-26T13:03:37Z",
@@ -450,6 +866,14 @@
         {
           "ts": "2026-12-26T20:11:46Z",
           "value": 3183.0
+        },
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 3183.0
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 3186.0
         }
       ],
       "ci.pass_rate.30d": [
@@ -460,6 +884,14 @@
         {
           "ts": "2026-12-26T20:11:46Z",
           "value": 0.519
+        },
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 0.517
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 0.516
         }
       ],
       "ci.runs_completed.30d": [
@@ -470,6 +902,14 @@
         {
           "ts": "2026-12-26T20:11:46Z",
           "value": 27.0
+        },
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 29.0
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 31.0
         }
       ],
       "security.advisories.open": [
@@ -480,6 +920,14 @@
         {
           "ts": "2026-12-26T20:11:46Z",
           "value": 11.0
+        },
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 11.0
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
+          "value": 11.0
         }
       ],
       "workspace.crate_count": [
@@ -489,6 +937,14 @@
         },
         {
           "ts": "2026-12-26T20:11:46Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-26T21:24:58Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-27T05:02:21Z",
           "value": 1.0
         }
       ]
@@ -506,7 +962,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/tamper-audit",
         "unit": "count",
-        "value": 3183
+        "value": 3186
       },
       {
         "label": "measured",
@@ -520,14 +976,14 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/auditlog/actions",
         "unit": "ratio",
-        "value": 0.517
+        "value": 0.515
       },
       {
         "label": "measured",
         "name": "ci.runs_completed.30d",
         "source": "https://github.com/WyattAu/auditlog/actions",
         "unit": "count",
-        "value": 29
+        "value": 33
       },
       {
         "label": "measured",
@@ -535,6 +991,83 @@
         "source": "cargo audit",
         "unit": "count",
         "value": 11
+      },
+      {
+        "label": "measured",
+        "name": "code.lines",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 1781
+      },
+      {
+        "label": "measured",
+        "name": "code.files",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 13
+      },
+      {
+        "label": "measured",
+        "name": "code.unsafe_blocks",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "code.unwraps",
+        "source": "source scan + Cargo.toml",
+        "unit": "count",
+        "value": 72
+      },
+      {
+        "label": "measured",
+        "name": "code.msrv",
+        "source": "Cargo.toml",
+        "unit": "text",
+        "value": "1.85"
+      },
+      {
+        "label": "measured",
+        "name": "graph.lock_packages",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 272
+      },
+      {
+        "label": "measured",
+        "name": "graph.deps_direct",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 12
+      },
+      {
+        "label": "measured",
+        "name": "graph.duplicate_crates",
+        "source": "Cargo.lock",
+        "unit": "count",
+        "value": 18
+      },
+      {
+        "label": "measured",
+        "name": "size.artifacts",
+        "source": "artifact stat (existing build output)",
+        "unit": "count",
+        "value": 3
+      },
+      {
+        "label": "measured",
+        "name": "size.total_bytes",
+        "source": "artifact stat (existing build output)",
+        "unit": "bytes",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "size.largest_bytes",
+        "source": "artifact stat (existing build output)",
+        "unit": "bytes",
+        "value": 0
       },
       {
         "label": "measured",
@@ -808,6 +1341,34 @@
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
         "value": 0.02642701282051282
+      },
+      {
+        "label": "measured",
+        "name": "progress.todo",
+        "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "progress.fixme",
+        "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
+        "unit": "count",
+        "value": 0
+      },
+      {
+        "label": "measured",
+        "name": "progress.open_issues",
+        "source": "GitHub open issues+PRs",
+        "unit": "count",
+        "value": 5
+      },
+      {
+        "label": "measured",
+        "name": "security.secrets_found",
+        "source": "gitleaks detect",
+        "unit": "count",
+        "value": 0
       }
     ],
     "repo": "auditlog",
@@ -815,6 +1376,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-26T21:24:58Z",
+  "updated_at": "2026-12-27T05:12:41Z",
   "ver": 1
 }
