@@ -88,3 +88,10 @@ xorshift sweep. Each instant compares the full RFC 3339 byte string.
 (`src/file.rs`, `tests/file_store.rs`); the files changed here are
 rustfmt-clean. The pre-existing drift was left alone rather than mixed into
 the migration commit.
+
+## Deletion executed (lane J1, RUSTSEC-2026-0543)
+
+The documented deletion step is applied: chrono left the dependency graph,
+jiff is the only engine, the dual-run differential harness is retired.
+Classified-delta notes above are retained as the migration evidence. The
+advisory deny (cargo deny advisories, RUSTSEC-2026-0543) is clear.

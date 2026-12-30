@@ -1,16 +1,15 @@
-use chrono::{DateTime, Utc};
+use jiff::Timestamp;
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use uuid::Uuid;
 
 /// A single immutable audit log entry.
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
-#[cfg_attr(feature = "persistence", derive(sqlx::FromRow))]
 pub struct AuditEntry {
     /// Unique identifier for this entry.
     pub id: Uuid,
     /// When the event occurred.
-    pub timestamp: DateTime<Utc>,
+    pub timestamp: Timestamp,
     /// The entity that performed the action.
     pub actor: String,
     /// The action that was performed.

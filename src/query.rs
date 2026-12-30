@@ -1,4 +1,4 @@
-use chrono::{DateTime, Utc};
+use jiff::Timestamp;
 use serde::{Deserialize, Serialize};
 
 use crate::entry::AuditEntry;
@@ -13,9 +13,9 @@ pub struct AuditQuery {
     /// Filter by resource.
     pub resource: Option<String>,
     /// Filter by time range (start, inclusive).
-    pub time_start: Option<DateTime<Utc>>,
+    pub time_start: Option<Timestamp>,
     /// Filter by time range (end, exclusive).
-    pub time_end: Option<DateTime<Utc>>,
+    pub time_end: Option<Timestamp>,
     /// Maximum number of results to return.
     pub limit: Option<usize>,
 }
@@ -45,7 +45,7 @@ impl AuditQuery {
     }
 
     /// Filter by time range.
-    pub fn by_time_range(mut self, start: DateTime<Utc>, end: DateTime<Utc>) -> Self {
+    pub fn by_time_range(mut self, start: Timestamp, end: Timestamp) -> Self {
         self.time_start = Some(start);
         self.time_end = Some(end);
         self
