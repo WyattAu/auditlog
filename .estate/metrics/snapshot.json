@@ -1,7 +1,7 @@
 {
   "data": {
-    "collected_at": "2026-12-30T05:03:09Z",
-    "commit": "ddce415",
+    "collected_at": "2026-12-30T18:47:16Z",
+    "commit": "d85c214",
     "families": {
       "bench": {
         "data": {
@@ -142,42 +142,42 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-30T05:03:04Z",
+        "updated_at": "2026-12-30T18:47:11Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "tamper-audit",
-          "downloads": 3383,
-          "downloads_recent": 3359,
+          "downloads": 3481,
+          "downloads_recent": 3457,
           "source": "https://crates.io/crates/tamper-audit",
           "status": "ok",
           "version_local": "0.3.0",
-          "version_published": "0.2.3",
+          "version_published": "0.3.0",
           "workspace_crates": 1
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-30T05:02:58Z",
+        "updated_at": "2026-12-30T18:47:07Z",
         "ver": 1
       },
       "ci": {
         "data": {
           "last_failure": {
-            "at": "2026-12-28T09:11:46Z",
+            "at": "2026-12-30T06:10:36Z",
             "workflow": "CI"
           },
-          "pass_rate": 0.522,
+          "pass_rate": 0.5,
           "repo": "WyattAu/auditlog",
           "runs_completed": 46,
-          "runs_success": 24,
+          "runs_success": 23,
           "source": "https://github.com/WyattAu/auditlog/actions",
           "status": "ok",
           "window_days": 30
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-30T05:03:00Z",
+        "updated_at": "2026-12-30T18:47:09Z",
         "ver": 1
       },
       "code": {
@@ -194,7 +194,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-30T05:03:03Z",
+        "updated_at": "2026-12-30T18:47:10Z",
         "ver": 1
       },
       "competitors": {
@@ -202,7 +202,7 @@
           "rows": [
             {
               "crate": "auditlog",
-              "direct_deps": 9,
+              "direct_deps": 8,
               "downloads": 29,
               "github": "WyattAu/auditlog",
               "license": "MIT",
@@ -220,7 +220,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-30T05:03:04Z",
+        "updated_at": "2026-12-30T18:47:11Z",
         "ver": 1
       },
       "docs": {
@@ -234,12 +234,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-30T05:03:04Z",
+        "updated_at": "2026-12-30T18:47:11Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 33,
+          "commits_90d": 35,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -248,7 +248,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-30T05:03:04Z",
+        "updated_at": "2026-12-30T18:47:11Z",
         "ver": 1
       },
       "graph": {
@@ -339,7 +339,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-30T05:03:04Z",
+        "updated_at": "2026-12-30T18:47:11Z",
         "ver": 1
       },
       "platform": {
@@ -358,7 +358,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-30T05:03:03Z",
+        "updated_at": "2026-12-30T18:47:10Z",
         "ver": 1
       },
       "progress": {
@@ -374,7 +374,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-30T05:03:04Z",
+        "updated_at": "2026-12-30T18:47:12Z",
         "ver": 1
       },
       "secrets": {
@@ -386,7 +386,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-30T05:03:06Z",
+        "updated_at": "2026-12-30T18:47:13Z",
         "ver": 1
       },
       "security": {
@@ -406,7 +406,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-30T05:03:03Z",
+        "updated_at": "2026-12-30T18:47:10Z",
         "ver": 1
       },
       "size": {
@@ -416,7 +416,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-30T05:03:04Z",
+        "updated_at": "2026-12-30T18:47:11Z",
         "ver": 1
       }
     },
@@ -1810,14 +1810,14 @@
         "name": "cargo.version.published",
         "source": "https://crates.io/crates/tamper-audit",
         "unit": "text",
-        "value": "0.2.3"
+        "value": "0.3.0"
       },
       {
         "label": "measured",
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/tamper-audit",
         "unit": "count",
-        "value": 3383
+        "value": 3481
       },
       {
         "label": "measured",
@@ -1831,7 +1831,7 @@
         "name": "ci.pass_rate.30d",
         "source": "https://github.com/WyattAu/auditlog/actions",
         "unit": "ratio",
-        "value": 0.522
+        "value": 0.5
       },
       {
         "label": "measured",
@@ -2224,6 +2224,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-30T05:03:09Z",
+  "updated_at": "2026-12-30T18:47:16Z",
   "ver": 1
 }

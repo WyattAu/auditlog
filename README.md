@@ -12,10 +12,10 @@ Tamper-evident audit logging for Rust; SHA-256 chain, immutable entries, and que
 <td valign="top">
 <table>
 <tr><th>metric</th><th>value</th><th>Δ</th></tr>
-<tr><td>cargo.version.published</td><td>0.2.3</td><td></td></tr>
-<tr><td>downloads</td><td>3,383</td><td><sub>↑</sub></td></tr>
+<tr><td>cargo.version.published</td><td>0.3.0</td><td></td></tr>
+<tr><td>downloads</td><td>3,481</td><td><sub>↑</sub></td></tr>
 <tr><td>crate_count</td><td>1</td><td><sub>=</sub></td></tr>
-<tr><td>ci.pass_rate.30d</td><td>52.2 %</td><td><sub>↓</sub></td></tr>
+<tr><td>ci.pass_rate.30d</td><td>50.0 %</td><td><sub>↓</sub></td></tr>
 <tr><td>ci.runs_completed.30d</td><td>46</td><td><sub>↑</sub></td></tr>
 <tr><td>security.advisories.open</td><td>1</td><td><sub>=</sub></td></tr>
 <tr><td>advisories vulns</td><td>1</td><td></td></tr>
@@ -89,7 +89,7 @@ Tamper-evident audit logging for Rust; SHA-256 chain, immutable entries, and que
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| auditlog | 0.1.0 | 29 | 1 | 5 | n/a | 9 | false | false |
+| auditlog | 0.1.0 | 29 | 1 | 5 | n/a | 8 | false | false |
 </details>
 
 ```mermaid
@@ -134,7 +134,7 @@ xychart-beta
 
 | Crate | Version | Downloads | Stars | Issues | MSRV | Deps | wasm | no_std |
 |---|---|---|---|---|---|---|---|---|
-| auditlog | 0.1.0 | 29 | 1 | 5 | n/a | 9 | false | false |
+| auditlog | 0.1.0 | 29 | 1 | 5 | n/a | 8 | false | false |
 </details>
 <!-- estate-metrics managed: end -->
 
