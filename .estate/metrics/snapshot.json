@@ -1,139 +1,139 @@
 {
   "data": {
-    "collected_at": "2026-12-29T05:01:11Z",
-    "commit": "fd48b6f",
+    "collected_at": "2026-12-30T05:03:09Z",
+    "commit": "ddce415",
     "families": {
       "bench": {
         "data": {
           "benches": [
             {
-              "mean_ms": 1.2037682958008564,
+              "mean_ms": 2.0892901775,
               "name": "audit-chain-verify-large",
-              "p50_ms": 1.2001456,
-              "p90_ms": 1.217134945945946,
-              "p95_ms": 1.2227620967741937,
-              "p999_ms": 1.3082471967213114,
-              "p99_ms": 1.279138,
+              "p50_ms": 2.082819625,
+              "p90_ms": 2.089251625,
+              "p95_ms": 2.1045319583333333,
+              "p999_ms": 2.2912833333333333,
+              "p99_ms": 2.2480164583333333,
               "samples": 100
             },
             {
-              "mean_ms": 0.12172515567987892,
+              "mean_ms": 0.2039021906748621,
               "name": "audit-chain-verify-medium",
-              "p50_ms": 0.12098120333333334,
-              "p90_ms": 0.12314727192982455,
-              "p95_ms": 0.1261466176470588,
-              "p999_ms": 0.14306568073136428,
-              "p99_ms": 0.13894616096866097,
+              "p50_ms": 0.20399730129870128,
+              "p90_ms": 0.2044617855670103,
+              "p95_ms": 0.2048102208333333,
+              "p999_ms": 0.2142252,
+              "p99_ms": 0.20496224057971013,
               "samples": 100
             },
             {
-              "mean_ms": 0.012926097795304018,
+              "mean_ms": 0.021897551147447236,
               "name": "audit-chain-verify-small",
-              "p50_ms": 0.012840388042991492,
-              "p90_ms": 0.01309400085160741,
-              "p95_ms": 0.013459734638495834,
-              "p999_ms": 0.014898954004329003,
-              "p99_ms": 0.01468325878332194,
+              "p50_ms": 0.02186901228733459,
+              "p90_ms": 0.02201411904761905,
+              "p95_ms": 0.02223511155606407,
+              "p999_ms": 0.023315847826086956,
+              "p99_ms": 0.02314167085119412,
               "samples": 100
             },
             {
-              "mean_ms": 0.001124408498348917,
+              "mean_ms": 0.0019807993805601265,
               "name": "audit-entry-compute-hash",
-              "p50_ms": 0.0011210181563020788,
-              "p90_ms": 0.0011354905929304448,
-              "p95_ms": 0.001138756052610644,
-              "p999_ms": 0.0012861725438855808,
-              "p99_ms": 0.0012424253135689851,
+              "p50_ms": 0.001971254339133737,
+              "p90_ms": 0.001986732604373758,
+              "p95_ms": 0.0020159858203718864,
+              "p999_ms": 0.002167901861557925,
+              "p99_ms": 0.002144702394329674,
               "samples": 100
             },
             {
-              "mean_ms": 0.001307305070723526,
+              "mean_ms": 0.0022497068956006394,
               "name": "audit-entry-creation",
-              "p50_ms": 0.0013029186979166666,
-              "p90_ms": 0.0013201170789930556,
-              "p95_ms": 0.0013262710869859306,
-              "p999_ms": 0.0015340839973958331,
-              "p99_ms": 0.0013673623682950193,
+              "p50_ms": 0.0022521175974710224,
+              "p90_ms": 0.002267583293969454,
+              "p95_ms": 0.002270561073059361,
+              "p999_ms": 0.0026057031963470324,
+              "p99_ms": 0.0023633653649560416,
               "samples": 100
             },
             {
-              "mean_ms": 0.0011257971671024688,
+              "mean_ms": 0.002006683039981213,
               "name": "audit-entry-verify-hash",
-              "p50_ms": 0.0011200909018241115,
-              "p90_ms": 0.001147649453837876,
-              "p95_ms": 0.0011517696210494646,
-              "p999_ms": 0.0012931676477575694,
-              "p99_ms": 0.0012398710339981624,
+              "p50_ms": 0.002000158390303758,
+              "p90_ms": 0.0020172147783251233,
+              "p95_ms": 0.002026173061154029,
+              "p999_ms": 0.0025877361054766736,
+              "p99_ms": 0.002125178498985801,
               "samples": 100
             },
             {
-              "mean_ms": 0.0029085674516168133,
+              "mean_ms": 0.004896081482592562,
               "name": "audit-log-append",
-              "p50_ms": 0.0028745035474411124,
-              "p90_ms": 0.002924102210945995,
-              "p95_ms": 0.0029388730173745786,
-              "p999_ms": 0.004813534213098729,
-              "p99_ms": 0.0037915995550611794,
+              "p50_ms": 0.0048747051903114185,
+              "p90_ms": 0.004915188292964244,
+              "p95_ms": 0.004977818836045057,
+              "p999_ms": 0.006140398039215686,
+              "p99_ms": 0.005205382352941177,
               "samples": 100
             },
             {
-              "mean_ms": 0.004574259871911031,
+              "mean_ms": 0.007604821850602739,
               "name": "audit-log-append-chained",
-              "p50_ms": 0.004559149621212121,
-              "p90_ms": 0.004634172077922077,
-              "p95_ms": 0.004682012308478039,
-              "p999_ms": 0.005098277272727273,
-              "p99_ms": 0.00500351251475797,
+              "p50_ms": 0.007582551020408163,
+              "p90_ms": 0.007642888514389422,
+              "p95_ms": 0.007667205346700083,
+              "p999_ms": 0.008380721804511278,
+              "p99_ms": 0.008218660714285713,
               "samples": 100
             },
             {
-              "mean_ms": 0.001357808960661652,
+              "mean_ms": 0.002194103491799548,
               "name": "audit-log-new",
-              "p50_ms": 0.00133819375,
-              "p90_ms": 0.0013636285373608904,
-              "p95_ms": 0.0013738267905405404,
-              "p999_ms": 0.002075477799227799,
-              "p99_ms": 0.001989364394829612,
+              "p50_ms": 0.0021876749448123617,
+              "p90_ms": 0.0022094225073583515,
+              "p95_ms": 0.0022126885894800945,
+              "p999_ms": 0.002519664459161148,
+              "p99_ms": 0.002315273230871756,
               "samples": 100
             },
             {
-              "mean_ms": 0.005663672056532225,
+              "mean_ms": 0.007225079724646476,
               "name": "audit-query-by-action",
-              "p50_ms": 0.00563445673076923,
-              "p90_ms": 0.005697551804812834,
-              "p95_ms": 0.005726816603535354,
-              "p999_ms": 0.00705195466507177,
-              "p99_ms": 0.006331003264023211,
+              "p50_ms": 0.007213604591836734,
+              "p90_ms": 0.007439788873626374,
+              "p95_ms": 0.007495096921182266,
+              "p999_ms": 0.008707807142857142,
+              "p99_ms": 0.008514206802721087,
               "samples": 100
             },
             {
-              "mean_ms": 0.008418200453497247,
+              "mean_ms": 0.010069639531677804,
               "name": "audit-query-by-actor",
-              "p50_ms": 0.008403598777438178,
-              "p90_ms": 0.008501329297820822,
-              "p95_ms": 0.008524086739780657,
-              "p999_ms": 0.008991294763146458,
-              "p99_ms": 0.008866,
+              "p50_ms": 0.010014815108132805,
+              "p90_ms": 0.010203086005830904,
+              "p95_ms": 0.01022231746031746,
+              "p999_ms": 0.011838897959183674,
+              "p99_ms": 0.011099969387755102,
               "samples": 100
             },
             {
-              "mean_ms": 0.001478754520728521,
+              "mean_ms": 0.002361508744682467,
               "name": "audit-query-by-resource",
-              "p50_ms": 0.0014410665195233993,
-              "p90_ms": 0.0014760457364341084,
-              "p95_ms": 0.0015804586314847942,
-              "p999_ms": 0.0026259659712722302,
-              "p99_ms": 0.0021492021257267444,
+              "p50_ms": 0.0023575412216288384,
+              "p90_ms": 0.0023729864485981305,
+              "p95_ms": 0.002383186890212591,
+              "p999_ms": 0.002506913551401869,
+              "p99_ms": 0.002435293132070831,
               "samples": 100
             },
             {
-              "mean_ms": 0.0173336622120264,
+              "mean_ms": 0.020221345086994098,
               "name": "audit-structured-query",
-              "p50_ms": 0.01730032075471698,
-              "p90_ms": 0.017475043859649122,
-              "p95_ms": 0.017503638157894737,
-              "p999_ms": 0.01943126062378168,
-              "p99_ms": 0.01814754385964912,
+              "p50_ms": 0.02019795290322581,
+              "p90_ms": 0.020289557272727275,
+              "p95_ms": 0.020372148266666668,
+              "p999_ms": 0.02172106,
+              "p99_ms": 0.020466154098360657,
               "samples": 100
             }
           ],
@@ -142,23 +142,23 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.bench",
-        "updated_at": "2026-12-29T05:01:07Z",
+        "updated_at": "2026-12-30T05:03:04Z",
         "ver": 1
       },
       "cargo": {
         "data": {
           "crate": "tamper-audit",
-          "downloads": 3269,
-          "downloads_recent": 3245,
+          "downloads": 3383,
+          "downloads_recent": 3359,
           "source": "https://crates.io/crates/tamper-audit",
           "status": "ok",
-          "version_local": "0.2.3",
+          "version_local": "0.3.0",
           "version_published": "0.2.3",
           "workspace_crates": 1
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.cargo",
-        "updated_at": "2026-12-29T05:01:04Z",
+        "updated_at": "2026-12-30T05:02:58Z",
         "ver": 1
       },
       "ci": {
@@ -177,24 +177,24 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.ci",
-        "updated_at": "2026-12-29T05:01:05Z",
+        "updated_at": "2026-12-30T05:03:00Z",
         "ver": 1
       },
       "code": {
         "data": {
           "edition": "2024",
-          "features": 4,
+          "features": 3,
           "files": 13,
-          "lines": 1781,
+          "lines": 1799,
           "msrv": "1.85",
           "source": "source scan + Cargo.toml",
           "status": "ok",
           "unsafe_blocks": 1,
-          "unwrap_expect": 72
+          "unwrap_expect": 79
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.code",
-        "updated_at": "2026-12-29T05:01:06Z",
+        "updated_at": "2026-12-30T05:03:03Z",
         "ver": 1
       },
       "competitors": {
@@ -220,7 +220,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.competitors",
-        "updated_at": "2026-12-29T05:01:07Z",
+        "updated_at": "2026-12-30T05:03:04Z",
         "ver": 1
       },
       "docs": {
@@ -234,12 +234,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.docs",
-        "updated_at": "2026-12-29T05:01:07Z",
+        "updated_at": "2026-12-30T05:03:04Z",
         "ver": 1
       },
       "git": {
         "data": {
-          "commits_90d": 30,
+          "commits_90d": 33,
           "contributors": 3,
           "last_commit_age_days": 0,
           "source": "git log/shortlog/tag",
@@ -248,12 +248,12 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.git",
-        "updated_at": "2026-12-29T05:01:07Z",
+        "updated_at": "2026-12-30T05:03:04Z",
         "ver": 1
       },
       "graph": {
         "data": {
-          "deps_direct": 12,
+          "deps_direct": 11,
           "duplicate_crates": 19,
           "duplicates": [
             {
@@ -333,13 +333,13 @@
               "versions": 2
             }
           ],
-          "lock_packages": 274,
+          "lock_packages": 264,
           "source": "Cargo.lock",
           "status": "ok"
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.graph",
-        "updated_at": "2026-12-29T05:01:07Z",
+        "updated_at": "2026-12-30T05:03:04Z",
         "ver": 1
       },
       "platform": {
@@ -358,7 +358,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.platform",
-        "updated_at": "2026-12-29T05:01:06Z",
+        "updated_at": "2026-12-30T05:03:03Z",
         "ver": 1
       },
       "progress": {
@@ -366,7 +366,7 @@
           "files": 13,
           "fixme": 0,
           "hack": 0,
-          "lines": 1781,
+          "lines": 1799,
           "open_issues": 5,
           "source": "source scan (raw word counts incl. tests) + GitHub open issues+PRs",
           "status": "ok",
@@ -374,7 +374,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.progress",
-        "updated_at": "2026-12-29T05:01:08Z",
+        "updated_at": "2026-12-30T05:03:04Z",
         "ver": 1
       },
       "secrets": {
@@ -386,7 +386,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.secrets",
-        "updated_at": "2026-12-29T05:01:08Z",
+        "updated_at": "2026-12-30T05:03:06Z",
         "ver": 1
       },
       "security": {
@@ -400,11 +400,13 @@
           ],
           "advisories_open": 1,
           "source": "cargo audit (auditlog)",
-          "status": "ok"
+          "status": "ok",
+          "vulns": 1,
+          "warnings": 0
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.security",
-        "updated_at": "2026-12-29T05:01:06Z",
+        "updated_at": "2026-12-30T05:03:03Z",
         "ver": 1
       },
       "size": {
@@ -414,7 +416,7 @@
         },
         "fmt": "estate.data",
         "kind": "estate.metrics.size",
-        "updated_at": "2026-12-29T05:01:07Z",
+        "updated_at": "2026-12-30T05:03:04Z",
         "ver": 1
       }
     },
@@ -439,6 +441,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 3.023703411764706
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 1.2001456
         }
       ],
       "bench.audit-chain-verify-large.p95": [
@@ -461,6 +467,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 3.4442958823529413
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 1.2227620967741937
         }
       ],
       "bench.audit-chain-verify-large.p99": [
@@ -483,6 +493,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 3.4599747647058825
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 1.279138
         }
       ],
       "bench.audit-chain-verify-medium.p50": [
@@ -505,6 +519,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.28913994623655914
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.12098120333333334
         }
       ],
       "bench.audit-chain-verify-medium.p95": [
@@ -527,6 +545,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.29488645
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.1261466176470588
         }
       ],
       "bench.audit-chain-verify-medium.p99": [
@@ -549,6 +571,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.29615332653061227
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.13894616096866097
         }
       ],
       "bench.audit-chain-verify-small.p50": [
@@ -571,6 +597,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.03209811884550085
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.012840388042991492
         }
       ],
       "bench.audit-chain-verify-small.p95": [
@@ -593,6 +623,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.03264200474383302
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.013459734638495834
         }
       ],
       "bench.audit-chain-verify-small.p99": [
@@ -615,6 +649,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.03285170023603461
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.01468325878332194
         }
       ],
       "bench.audit-entry-compute-hash.p50": [
@@ -637,6 +675,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.00286680462962963
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0011210181563020788
         }
       ],
       "bench.audit-entry-compute-hash.p95": [
@@ -659,6 +701,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.002920658563899868
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.001138756052610644
         }
       ],
       "bench.audit-entry-compute-hash.p99": [
@@ -681,6 +727,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.002964637855072464
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0012424253135689851
         }
       ],
       "bench.audit-entry-creation.p50": [
@@ -703,6 +753,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.0034937194192552574
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0013029186979166666
         }
       ],
       "bench.audit-entry-creation.p95": [
@@ -725,6 +779,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.003585147247119078
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0013262710869859306
         }
       ],
       "bench.audit-entry-creation.p99": [
@@ -747,6 +805,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.003638120892018779
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0013673623682950193
         }
       ],
       "bench.audit-entry-verify-hash.p50": [
@@ -769,6 +831,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.00281711773037827
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0011200909018241115
         }
       ],
       "bench.audit-entry-verify-hash.p95": [
@@ -791,6 +857,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.0028679779036827197
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0011517696210494646
         }
       ],
       "bench.audit-entry-verify-hash.p99": [
@@ -813,6 +883,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.0029079631728045324
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0012398710339981624
         }
       ],
       "bench.audit-log-append-chained.p50": [
@@ -835,6 +909,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.01032174854840621
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.004559149621212121
         }
       ],
       "bench.audit-log-append-chained.p95": [
@@ -857,6 +935,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.010683449337260675
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.004682012308478039
         }
       ],
       "bench.audit-log-append-chained.p99": [
@@ -879,6 +961,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.010737848674521351
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.00500351251475797
         }
       ],
       "bench.audit-log-append.p50": [
@@ -901,6 +987,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.006751991889063318
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0028745035474411124
         }
       ],
       "bench.audit-log-append.p95": [
@@ -923,6 +1013,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.006979209677419355
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0029388730173745786
         }
       ],
       "bench.audit-log-append.p99": [
@@ -945,6 +1039,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.007411166357452072
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0037915995550611794
         }
       ],
       "bench.audit-log-new.p50": [
@@ -967,6 +1065,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.00312363636936256
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.00133819375
         }
       ],
       "bench.audit-log-new.p95": [
@@ -989,6 +1091,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.0031789268077601408
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0013738267905405404
         }
       ],
       "bench.audit-log-new.p99": [
@@ -1011,6 +1117,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.003245002914951989
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.001989364394829612
         }
       ],
       "bench.audit-query-by-action.p50": [
@@ -1033,6 +1143,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.008418915254237288
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.00563445673076923
         }
       ],
       "bench.audit-query-by-action.p95": [
@@ -1055,6 +1169,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.008606658260159281
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.005726816603535354
         }
       ],
       "bench.audit-query-by-action.p99": [
@@ -1077,6 +1195,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.008801623708143861
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.006331003264023211
         }
       ],
       "bench.audit-query-by-actor.p50": [
@@ -1099,6 +1221,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.01377971604063312
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.008403598777438178
         }
       ],
       "bench.audit-query-by-actor.p95": [
@@ -1121,6 +1247,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.013974375952790757
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.008524086739780657
         }
       ],
       "bench.audit-query-by-actor.p99": [
@@ -1143,6 +1273,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.014039046089118375
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.008866
         }
       ],
       "bench.audit-query-by-resource.p50": [
@@ -1165,6 +1299,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.0025661614532100467
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0014410665195233993
         }
       ],
       "bench.audit-query-by-resource.p95": [
@@ -1187,6 +1325,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.0026338084683148622
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0015804586314847942
         }
       ],
       "bench.audit-query-by-resource.p99": [
@@ -1209,6 +1351,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.002703820971867008
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0021492021257267444
         }
       ],
       "bench.audit-structured-query.p50": [
@@ -1231,6 +1377,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.02555848564102564
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.01730032075471698
         }
       ],
       "bench.audit-structured-query.p95": [
@@ -1253,6 +1403,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.026112707692307693
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.017503638157894737
         }
       ],
       "bench.audit-structured-query.p99": [
@@ -1275,6 +1429,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.02642701282051282
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.01814754385964912
         }
       ],
       "cargo.downloads": [
@@ -1305,6 +1463,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 3241.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 3269.0
         }
       ],
       "ci.pass_rate.30d": [
@@ -1335,6 +1497,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.524
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.522
         }
       ],
       "ci.runs_completed.30d": [
@@ -1365,6 +1531,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 42.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 46.0
         }
       ],
       "code.files": [
@@ -1378,6 +1548,10 @@
         },
         {
           "ts": "2026-12-27T13:20:48Z",
+          "value": 13.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
           "value": 13.0
         }
       ],
@@ -1393,6 +1567,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 1781.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 1781.0
         }
       ],
       "code.unsafe_blocks": [
@@ -1406,6 +1584,10 @@
         },
         {
           "ts": "2026-12-27T13:20:48Z",
+          "value": 1.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
           "value": 1.0
         }
       ],
@@ -1421,6 +1603,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 72.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 72.0
         }
       ],
       "graph.deps_direct": [
@@ -1434,6 +1620,10 @@
         },
         {
           "ts": "2026-12-27T13:20:48Z",
+          "value": 12.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
           "value": 12.0
         }
       ],
@@ -1449,6 +1639,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 19.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 19.0
         }
       ],
       "graph.lock_packages": [
@@ -1462,6 +1656,10 @@
         },
         {
           "ts": "2026-12-27T13:20:48Z",
+          "value": 274.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
           "value": 274.0
         }
       ],
@@ -1477,6 +1675,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 0.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 0.0
         }
       ],
       "progress.open_issues": [
@@ -1491,6 +1693,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 5.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 5.0
         }
       ],
       "progress.todo": [
@@ -1504,6 +1710,10 @@
         },
         {
           "ts": "2026-12-27T13:20:48Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
           "value": 0.0
         }
       ],
@@ -1535,6 +1745,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 1.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 1.0
         }
       ],
       "security.secrets_found": [
@@ -1548,6 +1762,10 @@
         },
         {
           "ts": "2026-12-27T13:20:48Z",
+          "value": 0.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
           "value": 0.0
         }
       ],
@@ -1579,6 +1797,10 @@
         {
           "ts": "2026-12-27T13:20:48Z",
           "value": 1.0
+        },
+        {
+          "ts": "2026-12-29T05:01:11Z",
+          "value": 1.0
         }
       ]
     },
@@ -1595,7 +1817,7 @@
         "name": "cargo.downloads",
         "source": "https://crates.io/crates/tamper-audit",
         "unit": "count",
-        "value": 3269
+        "value": 3383
       },
       {
         "label": "measured",
@@ -1621,16 +1843,30 @@
       {
         "label": "measured",
         "name": "security.advisories.open",
-        "source": "cargo audit",
+        "source": "cargo audit (auditlog)",
         "unit": "count",
         "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "security.vulns",
+        "source": "cargo audit (auditlog)",
+        "unit": "count",
+        "value": 1
+      },
+      {
+        "label": "measured",
+        "name": "security.warnings",
+        "source": "cargo audit (auditlog)",
+        "unit": "count",
+        "value": 0
       },
       {
         "label": "measured",
         "name": "code.lines",
         "source": "source scan + Cargo.toml",
         "unit": "count",
-        "value": 1781
+        "value": 1799
       },
       {
         "label": "measured",
@@ -1651,7 +1887,7 @@
         "name": "code.unwraps",
         "source": "source scan + Cargo.toml",
         "unit": "count",
-        "value": 72
+        "value": 79
       },
       {
         "label": "measured",
@@ -1665,14 +1901,14 @@
         "name": "graph.lock_packages",
         "source": "Cargo.lock",
         "unit": "count",
-        "value": 274
+        "value": 264
       },
       {
         "label": "measured",
         "name": "graph.deps_direct",
         "source": "Cargo.lock",
         "unit": "count",
-        "value": 12
+        "value": 11
       },
       {
         "label": "measured",
@@ -1686,273 +1922,273 @@
         "name": "bench.audit-chain-verify-large.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 1.2001456
+        "value": 2.082819625
       },
       {
         "label": "measured",
         "name": "bench.audit-chain-verify-large.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 1.2227620967741937
+        "value": 2.1045319583333333
       },
       {
         "label": "measured",
         "name": "bench.audit-chain-verify-large.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 1.279138
+        "value": 2.2480164583333333
       },
       {
         "label": "measured",
         "name": "bench.audit-chain-verify-medium.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.12098120333333334
+        "value": 0.20399730129870128
       },
       {
         "label": "measured",
         "name": "bench.audit-chain-verify-medium.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.1261466176470588
+        "value": 0.2048102208333333
       },
       {
         "label": "measured",
         "name": "bench.audit-chain-verify-medium.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.13894616096866097
+        "value": 0.20496224057971013
       },
       {
         "label": "measured",
         "name": "bench.audit-chain-verify-small.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.012840388042991492
+        "value": 0.02186901228733459
       },
       {
         "label": "measured",
         "name": "bench.audit-chain-verify-small.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.013459734638495834
+        "value": 0.02223511155606407
       },
       {
         "label": "measured",
         "name": "bench.audit-chain-verify-small.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.01468325878332194
+        "value": 0.02314167085119412
       },
       {
         "label": "measured",
         "name": "bench.audit-entry-compute-hash.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0011210181563020788
+        "value": 0.001971254339133737
       },
       {
         "label": "measured",
         "name": "bench.audit-entry-compute-hash.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.001138756052610644
+        "value": 0.0020159858203718864
       },
       {
         "label": "measured",
         "name": "bench.audit-entry-compute-hash.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0012424253135689851
+        "value": 0.002144702394329674
       },
       {
         "label": "measured",
         "name": "bench.audit-entry-creation.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0013029186979166666
+        "value": 0.0022521175974710224
       },
       {
         "label": "measured",
         "name": "bench.audit-entry-creation.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0013262710869859306
+        "value": 0.002270561073059361
       },
       {
         "label": "measured",
         "name": "bench.audit-entry-creation.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0013673623682950193
+        "value": 0.0023633653649560416
       },
       {
         "label": "measured",
         "name": "bench.audit-entry-verify-hash.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0011200909018241115
+        "value": 0.002000158390303758
       },
       {
         "label": "measured",
         "name": "bench.audit-entry-verify-hash.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0011517696210494646
+        "value": 0.002026173061154029
       },
       {
         "label": "measured",
         "name": "bench.audit-entry-verify-hash.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0012398710339981624
+        "value": 0.002125178498985801
       },
       {
         "label": "measured",
         "name": "bench.audit-log-append.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0028745035474411124
+        "value": 0.0048747051903114185
       },
       {
         "label": "measured",
         "name": "bench.audit-log-append.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0029388730173745786
+        "value": 0.004977818836045057
       },
       {
         "label": "measured",
         "name": "bench.audit-log-append.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0037915995550611794
+        "value": 0.005205382352941177
       },
       {
         "label": "measured",
         "name": "bench.audit-log-append-chained.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.004559149621212121
+        "value": 0.007582551020408163
       },
       {
         "label": "measured",
         "name": "bench.audit-log-append-chained.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.004682012308478039
+        "value": 0.007667205346700083
       },
       {
         "label": "measured",
         "name": "bench.audit-log-append-chained.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.00500351251475797
+        "value": 0.008218660714285713
       },
       {
         "label": "measured",
         "name": "bench.audit-log-new.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.00133819375
+        "value": 0.0021876749448123617
       },
       {
         "label": "measured",
         "name": "bench.audit-log-new.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0013738267905405404
+        "value": 0.0022126885894800945
       },
       {
         "label": "measured",
         "name": "bench.audit-log-new.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.001989364394829612
+        "value": 0.002315273230871756
       },
       {
         "label": "measured",
         "name": "bench.audit-query-by-action.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.00563445673076923
+        "value": 0.007213604591836734
       },
       {
         "label": "measured",
         "name": "bench.audit-query-by-action.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.005726816603535354
+        "value": 0.007495096921182266
       },
       {
         "label": "measured",
         "name": "bench.audit-query-by-action.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.006331003264023211
+        "value": 0.008514206802721087
       },
       {
         "label": "measured",
         "name": "bench.audit-query-by-actor.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.008403598777438178
+        "value": 0.010014815108132805
       },
       {
         "label": "measured",
         "name": "bench.audit-query-by-actor.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.008524086739780657
+        "value": 0.01022231746031746
       },
       {
         "label": "measured",
         "name": "bench.audit-query-by-actor.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.008866
+        "value": 0.011099969387755102
       },
       {
         "label": "measured",
         "name": "bench.audit-query-by-resource.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0014410665195233993
+        "value": 0.0023575412216288384
       },
       {
         "label": "measured",
         "name": "bench.audit-query-by-resource.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0015804586314847942
+        "value": 0.002383186890212591
       },
       {
         "label": "measured",
         "name": "bench.audit-query-by-resource.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.0021492021257267444
+        "value": 0.002435293132070831
       },
       {
         "label": "measured",
         "name": "bench.audit-structured-query.p50",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.01730032075471698
+        "value": 0.02019795290322581
       },
       {
         "label": "measured",
         "name": "bench.audit-structured-query.p95",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.017503638157894737
+        "value": 0.020372148266666668
       },
       {
         "label": "measured",
         "name": "bench.audit-structured-query.p99",
         "source": "criterion samples.json (nearest-rank percentiles over per-iteration latencies)",
         "unit": "millis",
-        "value": 0.01814754385964912
+        "value": 0.020466154098360657
       },
       {
         "label": "measured",
@@ -1988,6 +2224,6 @@
   },
   "fmt": "estate.data",
   "kind": "estate.metrics.snapshot",
-  "updated_at": "2026-12-29T05:01:11Z",
+  "updated_at": "2026-12-30T05:03:09Z",
   "ver": 1
 }
