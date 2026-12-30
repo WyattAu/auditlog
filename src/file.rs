@@ -41,7 +41,9 @@ impl FileStore {
     }
 
     fn lock_store(&self) -> std::sync::MutexGuard<'_, ()> {
-        self.lock.lock().unwrap_or_else(std::sync::PoisonError::into_inner)
+        self.lock
+            .lock()
+            .unwrap_or_else(std::sync::PoisonError::into_inner)
     }
 
     fn read_entries(&self) -> Result<Vec<AuditEntry>> {
