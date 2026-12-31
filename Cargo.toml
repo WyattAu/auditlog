@@ -27,7 +27,7 @@ async-trait = "0.1"
 # No sqlx chrono feature: the persistence layer converts at the boundary
 # (RFC 3339 text on write, epoch seconds + sub-second micros on read), so
 # chrono stays out of the dependency graph entirely.
-sqlx = { version = "0.8", features = ["runtime-tokio", "tls-rustls", "postgres", "uuid", "json"], optional = true }
+sqlx = { version = "0.9.1", features = ["runtime-tokio", "tls-rustls", "postgres", "uuid", "json"], optional = true }
 
 # wasm32-unknown-unknown: uuid's v4 randomness needs a named source there, and
 # getrandom 0.4 (uuid's rand backend) gates the target behind its wasm_js
